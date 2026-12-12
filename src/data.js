@@ -31,12 +31,10 @@ export const socials = [
 
 export const skills = {
   soft: [
-    "Teamwork and cross-functional collaboration",
-    "Problem-solving and analytical thinking",
+    "Cross-functional collaboration and customer service",
+    "Analytical problem-solving and attention to detail",
     "Communication and presentation",
-    "Task ownership and responsibility",
-    "Project management and organisation",
-    "Time management and attention to detail",
+    "Project management, time management and task ownership",
     "Adaptability and continuous learning",
   ],
 
@@ -127,6 +125,39 @@ export const projects = [
     githubUrl: "https://github.com/azlansindhi/FarmBasket",
     featured: false,
   },
+  {
+    id: 4,
+    title: "Open Banking Cash Flow Prototype",
+    eyebrow: "Fintech Analytics · Planned",
+    description:
+      "A planned React dashboard exploring synthetic UK transaction data and cash flow, with merchant categorisation, recurring payment detection, transaction filters and balance visualisation. The prototype will provide a foundation for secure Yapily sandbox integration and future fintech analytics.",
+    highlights: [
+      "Explore synthetic UK transaction data and cash flow in a React dashboard.",
+      "Plan merchant categorisation, recurring payment detection, transaction filters and balance visualisation.",
+      "Create a portfolio-ready foundation for secure Yapily sandbox integration and future fintech analytics.",
+    ],
+    tags: ["React", "JavaScript", "Vite", "Yapily Sandbox", "Fintech"],
+    liveUrl: "",
+    githubUrl: "",
+    featured: true,
+    planned: true,
+  },
+  {
+    id: 5,
+    title: "CountrySignals — Crime Insights Dashboard",
+    eyebrow: "Data Analytics & Visualisation",
+    description:
+      "An interactive crime insights dashboard with date, district and offence filters, visualisations and crime trend forecasting. Includes aggregate CSV exports and Power BI embed support, with model and report planning drafts.",
+    highlights: [
+      "Build an interactive dashboard with date, district and offence filters, visualisations and crime trend forecasting.",
+      "Add aggregate CSV exports and Power BI embed support, with model and report planning drafts.",
+      "Make public crime trends easier to explore and share, with clear context about data limitations.",
+    ],
+    tags: ["Next.js", "React", "TypeScript", "Recharts", "Python", "Power BI", "Socrata API"],
+    liveUrl: "",
+    githubUrl: "",
+    featured: true,
+  },
 ];
 
 export const certifications = [
@@ -178,6 +209,24 @@ export const certifications = [
 ];
 
 export const experience = [
+  {
+    id: 0,
+    role: "Website Developer / Technical Lead (Volunteer)",
+    company: "Black British Classical Foundation (BBCF) | UK",
+    type: "Web Development & Technical Leadership",
+    duration: "December 2026 – Present",
+    current: true,
+    description:
+      "Leading technical development of BBCF's new website with a UX/UI designer and external branding agency, supporting the technical handover and redevelopment process.",
+    highlights: [
+      "Developing a modern, responsive, content-managed website with Next.js, React and Sanity CMS.",
+      "Reviewing existing website architecture, source code and CMS configuration as part of the handover and redevelopment.",
+      "Planning Eventbrite ticketing and JustGiving donation integrations, alongside website architecture, technical requirements, user journeys and development plans.",
+      "Managing source code collaboration through GitHub and supporting Vercel deployment workflows.",
+      "Prioritising security, API token management, maintainability and accessibility for non-technical content administrators.",
+    ],
+    tags: ["Next.js", "React", "Sanity CMS", "Eventbrite", "JustGiving", "GitHub", "Vercel", "Accessibility"],
+  },
   {
     id: 1,
     role: "Full-Stack Developer",
@@ -250,6 +299,22 @@ export const experience = [
       "Automation",
       "Problem Solving",
     ],
+  },
+  {
+    id: 4,
+    role: "Front of House Team Member (Part-time)",
+    company: "Namaste Village, Twickenham",
+    type: "Hospitality & Customer Service",
+    duration: "Part-time",
+    current: false,
+    description:
+      "Supported restaurant service by welcoming guests, coordinating with kitchen and floor teams, and handling customer queries.",
+    highlights: [
+      "Welcomed and seated guests, took orders, and served food and drink in a busy restaurant.",
+      "Communicated clearly with kitchen and floor teams to keep service smooth at peak times.",
+      "Handled customer queries and requests calmly, with attention to detail and a friendly manner.",
+    ],
+    tags: ["Customer Service", "Teamwork", "Communication", "Time Management"],
   },
 ];
 
