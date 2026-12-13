@@ -285,7 +285,7 @@ export const experience = [
     role: "Computer Science & Applications Intern",
     company: "RUDRASOFT ITEK",
     type: "AI & ML Internship",
-    categories: ["Data-Related Work", "UK Work Experience"],
+    categories: ["Internship"],
     duration: "18 Dec 2025 – 18 Feb 2026",
     current: false,
     description:

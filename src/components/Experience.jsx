@@ -203,7 +203,7 @@ function ExperienceCard({ exp, index }) {
 }
 
 export default function Experience() {
-  const categories = ['All Experience', 'Software Work', 'Data-Related Work', 'UK Work Experience'];
+  const categories = ['All Experience', 'Software Work', 'UK Work Experience', 'Internship'];
   const [activeCategory, setActiveCategory] = useState(categories[0]);
   const visibleExperience = activeCategory === 'All Experience'
     ? experience
