@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { projects } from '../data';
 import SectionHeader from './SectionHeader';
 
-function ProjectCard({ project, index }) {
+export function ProjectCard({ project, index }) {
   const featured = project.featured;
 
   return (

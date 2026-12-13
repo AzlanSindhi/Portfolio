@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { experience, profile } from '../data';
+import { experience, profile, projects } from '../data';
 import SectionHeader from './SectionHeader';
+import { ProjectCard } from './Projects';
 
 function ExperienceCard({ exp, index }) {
   return (
@@ -203,7 +204,7 @@ function ExperienceCard({ exp, index }) {
 }
 
 export default function Experience() {
-  const categories = ['All Experience', 'Software Work', 'UK Work Experience', 'Internship'];
+  const categories = ['All Experience', 'Software Work', 'UK Work Experience', 'Internship', 'Personal Projects'];
   const [activeCategory, setActiveCategory] = useState(categories[0]);
   const visibleExperience = activeCategory === 'All Experience'
     ? experience
@@ -225,8 +226,10 @@ export default function Experience() {
           {categories.map(category => {
             const selected = activeCategory === category;
             const count = category === 'All Experience'
-              ? experience.length
-              : experience.filter(exp => exp.categories?.includes(category)).length;
+              ? experience.length + projects.length
+              : category === 'Personal Projects'
+                ? projects.length
+                : experience.filter(exp => exp.categories?.includes(category)).length;
 
             return (
               <button
@@ -249,6 +252,18 @@ export default function Experience() {
           })}
         </div>
 
+        {activeCategory === 'Personal Projects' ? (
+          <div className="projects-grid">
+            {projects.map((project, index) => (
+              <ProjectCard
+                key={project.id}
+                project={{ ...project, featured: false }}
+                index={index}
+              />
+            ))}
+          </div>
+        ) : (
+          <>
         <div className="experience-layout">
           {/* Timeline */}
           <div>
@@ -334,6 +349,27 @@ export default function Experience() {
             </div>
           </motion.div>
         </div>
+        {activeCategory === 'All Experience' && (
+          <div style={{ marginTop: '2.5rem' }}>
+            <h3 style={{
+              fontFamily: 'Syne, sans-serif', fontSize: '1.05rem', color: 'var(--text)',
+              letterSpacing: '-0.01em', marginBottom: '1rem',
+            }}>
+              Personal Projects
+            </h3>
+            <div className="projects-grid">
+              {projects.map((project, index) => (
+                <ProjectCard
+                  key={project.id}
+                  project={{ ...project, featured: false }}
+                  index={index}
+                />
+              ))}
+            </div>
+          </div>
+        )}
+          </>
+        )}
       </div>
 
       <style>{`

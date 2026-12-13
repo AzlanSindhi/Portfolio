@@ -4,7 +4,7 @@ import SectionHeader from './SectionHeader';
 
 const stats = [
   { num:'5+', label:'Projects Built' },
-  { num:'200K+', label:'Data Records Processed' },
+  { num:'200K+', label:'Rows Analysed' },
   { num:'MSc', label:'Kingston University' },
   { num:'7.59', label:'BCA CGPA (Distinction)' },
 ];
