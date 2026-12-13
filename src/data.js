@@ -214,6 +214,7 @@ export const experience = [
     role: "Website Developer / Technical Lead (Volunteer)",
     company: "Black British Classical Foundation (BBCF) | UK",
     type: "Web Development & Technical Leadership",
+    categories: ["Software Work", "UK Work Experience"],
     duration: "December 2026 – Present",
     current: true,
     description:
@@ -232,6 +233,7 @@ export const experience = [
     role: "Full-Stack Developer",
     company: "Satya News, Satya Digital",
     type: "Digital PR & Media",
+    categories: ["Software Work"],
     duration: "June 2026 – Present",
     current: true,
     liveUrl: "https://satyadigital.in",
@@ -258,6 +260,7 @@ export const experience = [
     role: "Full-Stack Developer",
     company: "Asmira Wellness",
     type: "Healthcare & Booking",
+    categories: ["Software Work"],
     duration: "March 2026 – Present",
     current: true,
     liveUrl: "https://www.asmira.in",
@@ -282,6 +285,7 @@ export const experience = [
     role: "Computer Science & Applications Intern",
     company: "RUDRASOFT ITEK",
     type: "AI & ML Internship",
+    categories: ["Data-Related Work", "UK Work Experience"],
     duration: "18 Dec 2025 – 18 Feb 2026",
     current: false,
     description:
@@ -305,6 +309,7 @@ export const experience = [
     role: "Front of House Team Member (Part-time)",
     company: "Namaste Village, Twickenham",
     type: "Hospitality & Customer Service",
+    categories: ["UK Work Experience"],
     duration: "Part-time",
     current: false,
     description:

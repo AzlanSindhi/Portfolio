@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { experience, profile } from '../data';
 import SectionHeader from './SectionHeader';
@@ -202,6 +203,12 @@ function ExperienceCard({ exp, index }) {
 }
 
 export default function Experience() {
+  const categories = ['All Experience', 'Software Work', 'Data-Related Work', 'UK Work Experience'];
+  const [activeCategory, setActiveCategory] = useState(categories[0]);
+  const visibleExperience = activeCategory === 'All Experience'
+    ? experience
+    : experience.filter(exp => exp.categories?.includes(activeCategory));
+
   return (
     <section id="experience" className="section-wrapper" style={{
       background: 'var(--bg2)',
@@ -210,10 +217,42 @@ export default function Experience() {
       <div className="section-inner">
         <SectionHeader num="02.5" title="Experience" />
 
+        <div
+          role="group"
+          aria-label="Filter experience by category"
+          style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem', marginBottom: '2rem' }}
+        >
+          {categories.map(category => {
+            const selected = activeCategory === category;
+            const count = category === 'All Experience'
+              ? experience.length
+              : experience.filter(exp => exp.categories?.includes(category)).length;
+
+            return (
+              <button
+                key={category}
+                type="button"
+                aria-pressed={selected}
+                onClick={() => setActiveCategory(category)}
+                style={{
+                  border: `1px solid ${selected ? 'var(--accent)' : 'var(--border)'}`,
+                  background: selected ? 'var(--pill-bg)' : 'var(--surface)',
+                  color: selected ? 'var(--accent)' : 'var(--muted)',
+                  borderRadius: '100px', padding: '0.6rem 0.95rem',
+                  fontFamily: 'DM Mono, monospace', fontSize: '0.7rem',
+                  fontWeight: 600, cursor: 'pointer', transition: 'all 0.2s ease',
+                }}
+              >
+                {category} <span style={{ opacity: 0.7 }}>({count})</span>
+              </button>
+            );
+          })}
+        </div>
+
         <div className="experience-layout">
           {/* Timeline */}
           <div>
-            {experience.map((exp, i) => (
+            {visibleExperience.map((exp, i) => (
               <ExperienceCard key={exp.id} exp={exp} index={i} />
             ))}
           </div>
